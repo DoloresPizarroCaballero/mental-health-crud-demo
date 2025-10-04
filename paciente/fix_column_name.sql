@@ -11,3 +11,4 @@ DESCRIBE paciente;
 
 -- Mostrar información sobre la tabla
 SHOW CREATE TABLE paciente;
+

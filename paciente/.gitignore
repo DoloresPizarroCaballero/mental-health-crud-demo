@@ -1,0 +1,289 @@
+# =====================================================
+# .gitignore para Proyecto Java con Maven
+# Sistema de Gestión de Pacientes
+# =====================================================
+
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+
+# Archivos de NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Archivos de Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Archivos de Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+.project
+.classpath
+.factorypath
+.target
+.sts4-cache
+
+# Archivos de IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Archivos de VS Code
+.vscode/
+
+# Archivos del sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archivos de logs
+*.log
+logs/
+
+# Archivos de configuración local
+application-local.properties
+application-dev.properties
+config/local/
+
+# Archivos de base de datos local
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de backup
+*.backup
+*.bak
+*.old
+
+# Archivos temporales
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Archivos de configuración específicos del proyecto
+# (Descomenta si necesitas ignorar archivos específicos)
+# persistence-local.xml
+# application-local.properties
+
+# Archivos de documentación generada
+docs/generated/
+api-docs/
+
+# Archivos de pruebas
+test-results/
+coverage/
+
+# Archivos de dependencias
+lib/
+libs/
+vendor/
+
+# Archivos de configuración de IDE específicos
+*.launch
+*.prefs
+*.project
+*.classpath
+*.settings/
+
+# Archivos de Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Archivos de Gradle (si se usa en el futuro)
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# Archivos de Node.js (si se usa en el futuro)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de Python (si se usa en el futuro)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Archivos de Docker (si se usa en el futuro)
+.dockerignore
+Dockerfile
+docker-compose.yml
+docker-compose.override.yml
+
+# Archivos de Kubernetes (si se usa en el futuro)
+*.yaml
+*.yml
+k8s/
+
+# Archivos de CI/CD
+.github/workflows/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
+
+# Archivos de documentación generada
+site/
+target/site/
+
+# Archivos de configuración de base de datos local
+# (Descomenta si tienes archivos de configuración local)
+# src/main/resources/application-local.properties
+# src/main/resources/persistence-local.xml
+
+# Archivos de configuración de WAMP/XAMPP local
+# (Descomenta si tienes configuraciones específicas)
+# wamp-config/
+# xampp-config/
+
+# Archivos de backup de base de datos
+*.sql.backup
+*.sql.bak
+backup/
+backups/
+
+# Archivos de configuración de IDE específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# .vscode/settings.json
+# .idea/workspace.xml
+# .idea/tasks.xml
+# .idea/dictionaries
+# .idea/shelf
+
+# Archivos de configuración de Maven específicos
+# (Descomenta si tienes configuraciones específicas)
+# .mvn/maven.config
+# .mvn/jvm.config
+
+# Archivos de configuración de Java específicos
+# (Descomenta si tienes configuraciones específicas)
+# .java-version
+# .jvmopts
+
+# Archivos de configuración de base de datos específicos
+# (Descomenta si tienes configuraciones específicas)
+# database.properties
+# db-config.properties
+
+# Archivos de configuración de logging específicos
+# (Descomenta si tienes configuraciones específicas)
+# logback-local.xml
+# log4j2-local.xml
+
+# Archivos de configuración de aplicación específicos
+# (Descomenta si tienes configuraciones específicas)
+# application-local.yml
+# application-local.yaml
+# application-local.json
+
+# Archivos de configuración de persistencia específicos
+# (Descomenta si tienes configuraciones específicas)
+# persistence-local.xml
+# persistence-dev.xml
+
+# Archivos de configuración de Maven específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# pom-local.xml
+# pom-dev.xml
+
+# Archivos de configuración de IDE específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# .vscode/launch.json
+# .vscode/tasks.json
+# .idea/runConfigurations/
+
+# Archivos de configuración de base de datos específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# src/main/resources/database-local.properties
+# src/main/resources/db-config-local.properties
+
+# Archivos de configuración de logging específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# src/main/resources/logback-local.xml
+# src/main/resources/log4j2-local.xml
+
+# Archivos de configuración de aplicación específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# src/main/resources/application-local.yml
+# src/main/resources/application-local.yaml
+# src/main/resources/application-local.json
+
+# Archivos de configuración de persistencia específicos del proyecto
+# (Descomenta si tienes configuraciones específicos)
+# src/main/resources/persistence-local.xml
+# src/main/resources/persistence-dev.xml
+
+# Archivos de configuración de Maven específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# pom-local.xml
+# pom-dev.xml
+
+# Archivos de configuración de IDE específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# .vscode/launch.json
+# .vscode/tasks.json
+# .idea/runConfigurations/
+
+# Archivos de configuración de base de datos específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# src/main/resources/database-local.properties
+# src/main/resources/db-config-local.properties
+
+# Archivos de configuración de logging específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# src/main/resources/logback-local.xml
+# src/main/resources/log4j2-local.xml
+
+# Archivos de configuración de aplicación específicos del proyecto
+# (Descomenta si tienes configuraciones específicas)
+# src/main/resources/application-local.yml
+# src/main/resources/application-local.yaml
+# src/main/resources/application-local.json
+
+# Archivos de configuración de persistencia específicos del proyecto
+# (Descomenta si tienes configuraciones específicos)
+# src/main/resources/persistence-local.xml
+# src/main/resources/persistence-dev.xml
